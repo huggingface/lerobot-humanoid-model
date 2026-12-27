@@ -2,10 +2,8 @@
 
 Standalone model repository for LeRobot humanoid variants.
 
-Included model families:
-- `bipedal_plateform`
-- `bipedal_plateform_no_arms`
-- `lerobot_humanoide`
+Included model family:
+- `bipedal_platform_no_arms`
 
 ## Install
 
@@ -16,7 +14,7 @@ pip install -e .
 ## Python usage
 
 ```python
-from lerobot_humanoid_models.bipedal_plateform_no_arms import get_spec, ROBOT_XML
+from lerobot_humanoid_models.bipedal_platform_no_arms import get_spec, ROBOT_XML
 
 print(ROBOT_XML)
 spec = get_spec()
