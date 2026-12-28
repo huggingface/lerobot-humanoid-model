@@ -2,9 +2,9 @@
 
 ## Remote Reference
 
-- Remote repository: <https://github.com/Virgileboat/lerobot-humanoid-model>
-- Default branch: <https://github.com/Virgileboat/lerobot-humanoid-model/tree/main>
-- Current tracked upstream branch: `origin/main` (local branch currently `master`)
+- Remote repository: <https://github.com/huggingface/lerobot-humanoid-model>
+- Default branch: <https://github.com/huggingface/lerobot-humanoid-model/tree/main>
+- Current tracked upstream branch: `origin/main`
 
 ## Full Project Context
 
